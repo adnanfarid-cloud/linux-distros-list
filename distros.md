@@ -1,6 +1,7 @@
 # [Distros](https://distrowatch.com/)
 
 - [Alpine Linux](https://www.alpinelinux.org/)
+- [Archcraft](https://archcraft.io/)
 - [Debian](https://www.debian.org/)
 - [Garuda Linux](https://garudalinux.org/)
 - [Kali Linux](https://www.kali.org/)
