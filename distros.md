@@ -1,4 +1,4 @@
-# [Distros](https://distrowatch.com/)
+# [DistroWatch by Popularity](https://distrowatch.com/dwres.php?resource=popularity)
 
 - [Alpine Linux](https://www.alpinelinux.org/)
 - [Archcraft](https://archcraft.io/)
