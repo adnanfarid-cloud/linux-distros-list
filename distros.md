@@ -2,6 +2,7 @@
 
 - [Alpine Linux](https://www.alpinelinux.org/)
 - [Archcraft](https://archcraft.io/)
+- [AV Linux](http://www.bandshed.net/avlinux/)
 - [Debian](https://www.debian.org/)
 - [Garuda Linux](https://garudalinux.org/)
 - [Kali Linux](https://www.kali.org/)
