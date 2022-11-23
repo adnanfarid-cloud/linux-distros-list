@@ -4,6 +4,7 @@
 - [Archcraft](https://archcraft.io/)
 - [AV Linux](http://www.bandshed.net/avlinux/)
 - [Debian](https://www.debian.org/)
+- [EndeavourOS](https://endeavouros.com/)
 - [Garuda Linux](https://garudalinux.org/)
 - [Kali Linux](https://www.kali.org/)
 - [Linux Mint](https://linuxmint.com/)
