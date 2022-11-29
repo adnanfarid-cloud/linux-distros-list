@@ -1,4 +1,6 @@
-# [DistroWatch by Popularity](https://distrowatch.com/dwres.php?resource=popularity)
+- [DistroWatch by Popularity](https://distrowatch.com/dwres.php?resource=popularity)
+
+# Distros
 
 - [AlmaLinux](https://almalinux.org/)
 - [Alpine Linux](https://www.alpinelinux.org/)
