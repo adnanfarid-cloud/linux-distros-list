@@ -1,5 +1,6 @@
 # [DistroWatch by Popularity](https://distrowatch.com/dwres.php?resource=popularity)
 
+- [AlmaLinux](https://almalinux.org/)
 - [Alpine Linux](https://www.alpinelinux.org/)
 - [Archcraft](https://archcraft.io/)
 - [AV Linux](http://www.bandshed.net/avlinux/)
