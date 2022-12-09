@@ -23,3 +23,7 @@
 - [motionEyeOS](https://github.com/motioneye-project/motioneyeos)
 - [RetroPie](https://retropie.org.uk/)
 - [Volumio](https://volumio.com/en/get-started/)
+
+# Tools
+
+- [Ventoy](https://www.ventoy.net/en/)
