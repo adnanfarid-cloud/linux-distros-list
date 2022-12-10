@@ -4,7 +4,7 @@
 
 | Name  | Description |
 |---|---|
-| [AlmaLinux](https://almalinux.org/) | A 1:1 binary compatible clone of RHEL guided and built by the community. Fills the gap left by the discontinuation of the CentOS Linux stable release. |
+| [AlmaLinux](https://almalinux.org/) | A 1:1 binary compatible with RHEL and pre-Stream CentOS. Fills the gap left by the discontinuation of the CentOS Linux stable release. |
 |   |   |
 |   |   |
 
