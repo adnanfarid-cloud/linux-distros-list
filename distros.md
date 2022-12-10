@@ -8,7 +8,7 @@
 | [Alpine Linux](https://www.alpinelinux.org/) | A security-oriented, lightweight Linux distribution based on musl libc and busybox. |
 | [Archcraft](https://archcraft.io/) | Made on top of Arch Linux. It uses window managers and lightweight applications, which makes it super fast. With pre-configured settings, Archcraft provides you the best out of the box window manager experience. |
 | [AV Linux](http://www.bandshed.net/avlinux/) | A multimedia content-creation focus combined with the powerful versatility of MX Linux. |
-| [Debian](https://www.debian.org/) |  |
+| [Debian](https://www.debian.org/) | The universal operating system. |
 | [EndeavourOS](https://endeavouros.com/) |  |
 | [Garuda Linux](https://garudalinux.org/) |  |
 | [Kali Linux](https://www.kali.org/) |  |
