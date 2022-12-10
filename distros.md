@@ -12,10 +12,12 @@
 - [Kali Linux](https://www.kali.org/)
 - [Linux Mint](https://linuxmint.com/)
 - [MX Linux](https://mxlinux.org/)
+- [Parrot Security](https://parrotsec.org/)
 - [Pop!_OS](https://pop.system76.com/)
 - [Qubes](https://www.qubes-os.org/)
 - [Tails](https://tails.boum.org/)
 - [Ubuntu](https://ubuntu.com/)
+- [Ubuntu Studio](https://ubuntustudio.org/)
 
 # [Raspberry Pi](https://www.raspberrypi.com/)
 
