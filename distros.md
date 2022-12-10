@@ -2,11 +2,11 @@
 
 # Distros
 
-| Name  | Description |   |   |   |
-|---|---|---|---|---|
-| [AlmaLinux](https://almalinux.org/) | Fills the gap left by the discontinuation of the CentOS Linux stable release. AlmaLinux OS is a 1:1 binary compatible clone of RHEL® guided and built by the community. |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| Name  | Description |
+|---|---|
+| [AlmaLinux](https://almalinux.org/) | A 1:1 binary compatible clone of RHEL guided and built by the community. Fills the gap left by the discontinuation of the CentOS Linux stable release. |
+|   |   |
+|   |   |
 
 - [Alpine Linux](https://www.alpinelinux.org/)
 - [Archcraft](https://archcraft.io/)
