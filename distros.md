@@ -5,21 +5,21 @@
 | Name  | Description | Based on
 |---|---|---|
 | [AlmaLinux](https://almalinux.org/) | A 1:1 binary compatible with RHEL and pre-Stream CentOS. Fills the gap left by the discontinuation of the CentOS Linux stable release. | Fedora, Red Hat |
-| [Alpine Linux](https://www.alpinelinux.org/) | A security-oriented, lightweight Linux distribution based on musl libc and busybox. |  |
-| [Archcraft](https://archcraft.io/) | Made on top of Arch Linux. It uses window managers and lightweight applications, which makes it super fast. With pre-configured settings, Archcraft provides you the best out of the box window manager experience. |  |
-| [AV Linux](http://www.bandshed.net/avlinux/) | A multimedia content-creation focus combined with the powerful versatility of MX Linux. |  |
-| [Debian](https://www.debian.org/) | The universal operating system. |  |
-| [EndeavourOS](https://endeavouros.com/) |  |  |
-| [Garuda Linux](https://garudalinux.org/) |  |  |
-| [Kali Linux](https://www.kali.org/) |  |  |
-| [Linux Mint](https://linuxmint.com/) |  |  |
-| [MX Linux](https://mxlinux.org/) |  |  |
-| [Parrot Security](https://parrotsec.org/) |  |  |
-| [Pop!_OS](https://pop.system76.com/) |  |  |
-| [Qubes](https://www.qubes-os.org/) |  |  |
-| [Tails](https://tails.boum.org/) |  |  |
-| [Ubuntu](https://ubuntu.com/) |  |  |
-| [Ubuntu Studio](https://ubuntustudio.org/) |  |  |
+| [Alpine Linux](https://www.alpinelinux.org/) | A security-oriented, lightweight Linux distribution based on musl libc and busybox. | Independent |
+| [Archcraft](https://archcraft.io/) | Uses window managers and lightweight applications, which makes it super fast. With pre-configured settings, Archcraft provides you the best out of the box window manager experience. | Arch |
+| [AV Linux](http://www.bandshed.net/avlinux/) | A multimedia content-creation focus combined with the powerful versatility of MX Linux. | Debian, MX Linux |
+| [Debian](https://www.debian.org/) | The universal operating system. | Independent |
+| [EndeavourOS](https://endeavouros.com/) | Aims to be a spiritual successor to Antergos -- providing an easy setup and pre-configured desktop environment. | Arch |
+| [Garuda Linux](https://garudalinux.org/) | A performance-oriented distro with many performance enhancing tweaks. | Arch |
+| [Kali Linux](https://www.kali.org/) | A collection of security and forensics tools. | Debian (Testing) |
+| [Linux Mint](https://linuxmint.com/) | Goal is to provide a classic desktop experience with many convenient, custom tools and optional out-of-the-box multimedia support. | Debian, Ubuntu (LTS) |
+| [MX Linux](https://mxlinux.org/) | A cooperative venture between the antiX and former MEPIS Linux communities. A mid-weight operating system designed to combine an elegant and efficient desktop with simple configuration, high stability, solid performance and medium-sized footprint. | Debian (Stable), antiX |
+| [Parrot Security](https://parrotsec.org/) | A security-oriented distribution featuring a collection of utilities designed for penetration testing, computer forensics, reverse engineering, hacking, privacy, anonymity and cryptography.  | Debian (Testing) |
+| [Pop!_OS](https://pop.system76.com/) | Designed to have a minimal amount of clutter on the desktop without distractions in order to allow the user to focus on work. | Ubuntu, Debian |
+| [Qubes](https://www.qubes-os.org/) | Main concept is "security by isolation" by using domains implemented as lightweight Xen virtual machines. | Fedora |
+| [Tails](https://tails.boum.org/) | The Amnesic Incognito Live System (Tails) is a live DVD/USB with the goal of providing complete Internet anonymity for the user. | Debian (Stable) |
+| [Ubuntu](https://ubuntu.com/) | A complete desktop Linux operating system, freely available with both community and professional support. | Debian |
+| [Ubuntu Studio](https://ubuntustudio.org/) | An official variant of Ubuntu for creative individuals in the areas of audio production, video production, graphics design, photography and desktop publishing. | Debian, Ubuntu |
 
 # [Raspberry Pi](https://www.raspberrypi.com/)
 
