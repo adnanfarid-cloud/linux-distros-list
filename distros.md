@@ -25,6 +25,8 @@
 
 - [Raspberry Pi OS](https://www.raspberrypi.com/software/)
 - [motionEyeOS](https://github.com/motioneye-project/motioneyeos)
+- [OctoPrint](https://octoprint.org/)
+  - [OctoPi](https://octoprint.org/download/)
 - [RetroPie](https://retropie.org.uk/)
 - [Volumio](https://volumio.com/en/get-started/)
 
