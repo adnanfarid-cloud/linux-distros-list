@@ -19,6 +19,7 @@
 | [Q4OS](https://q4os.org/) | offer classic-style user interface (Trinity) and simple accessories, and to serve stable APIs for complex third-party applications. | Debian (Stable) |
 | [Qubes](https://www.qubes-os.org/) | Main concept is "security by isolation" by using domains implemented as lightweight Xen virtual machines. | Fedora |
 | [Tails](https://tails.boum.org/) | The Amnesic Incognito Live System (Tails) is a live DVD/USB with the goal of providing complete Internet anonymity for the user. | Debian (Stable) |
+| [Trisquel](https://trisquel.info/) | Trisquel GNU/Linux is a fully free operating system for home users, small enterprises and educational centers. | Debian, Ubuntu |
 | [Ubuntu](https://ubuntu.com/) | A complete desktop Linux operating system, freely available with both community and professional support. | Debian |
 | [Ubuntu Studio](https://ubuntustudio.org/) | An official variant of Ubuntu for creative individuals in the areas of audio production, video production, graphics design, photography and desktop publishing. | Debian, Ubuntu |
 
