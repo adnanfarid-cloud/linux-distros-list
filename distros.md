@@ -28,6 +28,7 @@
 | [Trisquel](https://trisquel.info/) | Trisquel GNU/Linux is a fully free operating system for home users, small enterprises and educational centers. | Debian, Ubuntu |
 | [Ubuntu](https://ubuntu.com/) | A complete desktop Linux operating system, freely available with both community and professional support. | Debian |
 | [Ubuntu Studio](https://ubuntustudio.org/) | An official variant of Ubuntu for creative individuals in the areas of audio production, video production, graphics design, photography and desktop publishing. | Debian, Ubuntu |
+| [UbuntuDDE](https://ubuntudde.com/) | UbuntuDDE is a remix of Ubuntu with the beautiful Deepin Desktop Environment (DDE). | Debian, Ubuntu |
 
 ## Other
 
