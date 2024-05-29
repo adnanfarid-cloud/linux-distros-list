@@ -29,6 +29,7 @@
 | [Ubuntu](https://ubuntu.com/) | A complete desktop Linux operating system, freely available with both community and professional support. | Debian |
 | [Ubuntu Studio](https://ubuntustudio.org/) | An official variant of Ubuntu for creative individuals in the areas of audio production, video production, graphics design, photography and desktop publishing. | Debian, Ubuntu |
 | [UbuntuDDE](https://ubuntudde.com/) | UbuntuDDE is a remix of Ubuntu with the beautiful Deepin Desktop Environment (DDE). | Debian, Ubuntu |
+| [Wubuntu](https://www.wubuntu.org/) | Wubuntu is an operating system based on Ubuntu LTS that has a similar appearance to Windows using the open-source themes. | Debian, Ubuntu |
 
 ## Other
 
