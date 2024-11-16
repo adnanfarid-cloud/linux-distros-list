@@ -16,6 +16,7 @@
 | Name  | Description | Based on
 |---|---|---|
 | [AV Linux](http://www.bandshed.net/avlinux/) | A multimedia content-creation focus combined with the powerful versatility of MX Linux. | Debian, MX Linux |
+| [Commodore OS](https://www.commodoreos.net/CommodoreOS.aspx) | This distribution was created for Commodore enthusiasts and people who appreciate a retro-style interface. | Debian, MX Linux |
 | [Debian](https://www.debian.org/) | The universal operating system. | Independent |
 | [Kali Linux](https://www.kali.org/) | A collection of security and forensics tools. | Debian (Testing) |
 | [Linux Mint](https://linuxmint.com/) | Goal is to provide a classic desktop experience with many convenient, custom tools and optional out-of-the-box multimedia support. | Debian, Ubuntu (LTS) |
