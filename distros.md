@@ -14,8 +14,8 @@
 
 | Name  | Description | Based on
 |---|---|---|
-| [Commodore OS](https://www.commodoreos.net/CommodoreOS.aspx) | This distribution was created for Commodore enthusiasts and people who appreciate a retro-style interface. | Debian, MX Linux |
 | [Debian](https://www.debian.org/CD/http-ftp/#stable) | The universal operating system. | Independent |
+| [Commodore OS](https://www.commodoreos.net/CommodoreOS.aspx) | This distribution was created for Commodore enthusiasts and people who appreciate a retro-style interface. | Debian, MX Linux |
 | [Kali Linux](https://www.kali.org/get-kali/#kali-installer-images) | A collection of security and forensics tools. | Debian (Testing) |
 | [Linux Mint](https://linuxmint.com/download.php) | Goal is to provide a classic desktop experience with many convenient, custom tools and optional out-of-the-box multimedia support. | Debian, Ubuntu (LTS) |
 | [MX Linux](https://mxlinux.org/download-links/) | A cooperative venture between the antiX and former MEPIS Linux communities. A mid-weight operating system designed to combine an elegant and efficient desktop with simple configuration, high stability, solid performance and medium-sized footprint. | Debian (Stable), antiX |
@@ -29,12 +29,18 @@
 | [UbuntuDDE](https://ubuntudde.com/download/) | UbuntuDDE is a remix of Ubuntu with the beautiful Deepin Desktop Environment (DDE). | Debian, Ubuntu |
 | [Wubuntu](https://wubuntu.org/download/) | Wubuntu is an operating system based on Ubuntu LTS that has a similar appearance to Windows using the open-source themes. | Debian, Ubuntu |
 
+## Fedora-based
+
+| Name  | Description | Based on
+|---|---|---|
+| [AlmaLinux](https://almalinux.org/get-almalinux/) | A 1:1 binary compatible with RHEL and pre-Stream CentOS. Fills the gap left by the discontinuation of the CentOS Linux stable release. | Fedora, Red Hat |
+| [Qubes](https://www.qubes-os.org/downloads/) | Main concept is "security by isolation" by using domains implemented as lightweight Xen virtual machines. | Fedora |
+
 ## Other
 
 | Name  | Description | Based on
 |---|---|---|
 | [AlmaLinux](https://almalinux.org/get-almalinux/) | A 1:1 binary compatible with RHEL and pre-Stream CentOS. Fills the gap left by the discontinuation of the CentOS Linux stable release. | Fedora, Red Hat |
-| [Alpine Linux](https://www.alpinelinux.org/downloads/) | A security-oriented, lightweight Linux distribution based on musl libc and busybox. | Independent |
 | [Qubes](https://www.qubes-os.org/downloads/) | Main concept is "security by isolation" by using domains implemented as lightweight Xen virtual machines. | Fedora |
 
 # [Raspberry Pi](https://www.raspberrypi.com/)
