@@ -52,4 +52,5 @@
 
 # Tools
 
+- [SystemRescue](https://www.system-rescue.org/Download/)
 - [Ventoy](https://www.ventoy.net/en/)
