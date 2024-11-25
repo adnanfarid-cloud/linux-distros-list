@@ -6,7 +6,7 @@
 
 | Name  | Description | Based on
 |---|---|---|
-| [Arch](https://archlinux.org/) | A minimalist, lightweight, and bleeding edge distribution that follows a rolling release model and offers customizability. It is a DIY distro for proficient GNU/Linux users who want to tweak their system according to their needs. | Independent |
+| [Arch](https://archlinux.org/download/) | A minimalist, lightweight, and bleeding edge distribution that follows a rolling release model and offers customizability. It is a DIY distro for proficient GNU/Linux users who want to tweak their system according to their needs. | Independent |
 | [Archcraft](https://archcraft.io/) | Uses window managers and lightweight applications, which makes it super fast. With pre-configured settings, Archcraft provides you the best out of the box window manager experience. | Arch |
 | [EndeavourOS](https://endeavouros.com/) | Aims to be a spiritual successor to Antergos -- providing an easy setup and pre-configured desktop environment. | Arch |
 | [Garuda Linux](https://garudalinux.org/) | A performance-oriented distro with many performance enhancing tweaks. | Arch |
