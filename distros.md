@@ -9,6 +9,7 @@
 | [Arch](https://archlinux.org/download/) | A minimalist, lightweight, and bleeding edge distribution that follows a rolling release model and offers customizability. It is a DIY distro for proficient GNU/Linux users who want to tweak their system according to their needs. | Independent |
 | [EndeavourOS](https://endeavouros.com/) | Aims to be a spiritual successor to Antergos -- providing an easy setup and pre-configured desktop environment. | Arch |
 | [Garuda Linux](https://garudalinux.org/downloads) | A performance-oriented distro with many performance enhancing tweaks. | Arch |
+| [Manjaro](https://manjaro.org/products/download/x86) | Manjaro is a fast, user-friendly, desktop-oriented operating system. Key features include intuitive installation process, automatic hardware detection, stable rolling-release model, ability to install multiple kernels, special Bash scripts for managing graphics drivers and extensive desktop configurability. | Arch |
 
 ## Debian-based
 
@@ -16,6 +17,7 @@
 |---|---|---|
 | [Debian](https://www.debian.org/CD/http-ftp/#stable) | The universal operating system. | Independent |
 | [Commodore OS](https://www.commodoreos.net/CommodoreOS.aspx) | This distribution was created for Commodore enthusiasts and people who appreciate a retro-style interface. | Debian, MX Linux |
+| [elementary OS](https://elementary.io/) | elementary OS include a custom desktop environment called Pantheon and many custom apps including Photos, Music, Videos, Calendar, Terminal, Files, and more. | Debian, Ubuntu |
 | [Kali Linux](https://www.kali.org/get-kali/#kali-installer-images) | A collection of security and forensics tools. | Debian (Testing) |
 | [Linux Mint](https://linuxmint.com/download.php) | Goal is to provide a classic desktop experience with many convenient, custom tools and optional out-of-the-box multimedia support. | Debian, Ubuntu (LTS) |
 | [MX Linux](https://mxlinux.org/download-links/) | A cooperative venture between the antiX and former MEPIS Linux communities. A mid-weight operating system designed to combine an elegant and efficient desktop with simple configuration, high stability, solid performance and medium-sized footprint. | Debian (Stable), antiX |
@@ -42,6 +44,7 @@
 | Name  | Description | Based on
 |---|---|---|
 | [Alpine Linux](https://www.alpinelinux.org/downloads/) | A security-oriented, lightweight Linux distribution based on musl libc and busybox. | Independent |
+| [openSUSE](https://www.opensuse.org/) | The openSUSE project is a community program sponsored by SUSE Linux and other companies. Promoting the use of Linux everywhere, this program provides free, easy access to openSUSE, a complete Linux distribution.  | Independent |
 
 # [Raspberry Pi](https://www.raspberrypi.com/)
 
