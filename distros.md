@@ -53,6 +53,7 @@
 - [motionEyeOS](https://github.com/motioneye-project/motioneyeos)
 - [OctoPrint](https://octoprint.org/)
   - [OctoPi](https://octoprint.org/download/)
+- [Recalbox](https://www.recalbox.com/download/stable/rpi/)
 - [RetroPie](https://retropie.org.uk/)
 - [Volumio](https://volumio.com/en/get-started/)
 
