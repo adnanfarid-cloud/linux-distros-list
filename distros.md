@@ -7,6 +7,7 @@
 | Name  | Description | Based on
 |---|---|---|
 | [Arch](https://archlinux.org/download/) | A minimalist, lightweight, and bleeding edge distribution that follows a rolling release model and offers customizability. It is a DIY distro for proficient GNU/Linux users who want to tweak their system according to their needs. | Independent |
+| [CachyOS](https://cachyos.org/) | It focuses on speed and security optimisations - the default Linux kernel is heavily optimised using the BORE (Burst-Oriented Response Enhancer) scheduler, while the desktop packages are compiled with LTO, x86-64-v3 and x86-64-v4, Zen 4 optimization, security flags and performance improvements. | Arch |
 | [EndeavourOS](https://endeavouros.com/) | Aims to be a spiritual successor to Antergos -- providing an easy setup and pre-configured desktop environment. | Arch |
 | [Garuda Linux](https://garudalinux.org/downloads) | A performance-oriented distro with many performance enhancing tweaks. | Arch |
 | [Manjaro](https://manjaro.org/products/download/x86) | A fast, user-friendly, desktop-oriented operating system. Key features include intuitive installation process, automatic hardware detection, stable rolling-release model, ability to install multiple kernels, special Bash scripts for managing graphics drivers and extensive desktop configurability. | Arch |
