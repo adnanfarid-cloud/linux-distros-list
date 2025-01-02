@@ -1,0 +1,27 @@
+Fetching version info...
+
+AlmaLinux: 9.5
+Alpine: 3.21.0
+ArchLinux: 2025.01.01
+CachyOS: 241221
+CommodoreOS: 20231213
+Debian: 12.8.0
+elementaryOS: 8.0-stable.20241122rc
+EndeavourOS: 2024.09.22
+Fedora: 41
+Garuda: 240428
+Kali: 2024.4
+LinuxMint: 22
+Manjaro: 24.2.1
+MXLinux: 23.4
+openSUSELEAP: 15.6
+OSGeoLive: 16.0
+ParrotSecurity: 6.2
+Pop!_OS: 22.04
+Q4OS: 5.7
+Qubes: 4.2.3
+RaspberryPiOS: 2024-11-19
+Tails: 6.10
+Ubuntu: 24.04.1
+UbuntuStudio: 24.04.1
+Wubuntu: 11.24.04.2
