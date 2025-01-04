@@ -122,17 +122,31 @@ regex='(?<=https://download.tails.net/tails/stable/tails-amd64-).*?(?=/tails-amd
 EOF
 )
 
+distros["UbuntuLTS"]=$(cat <<EOF
+url='https://ubuntu.com/download/desktop'
+opts='--compressed'
+regex='(?<=href="/download/desktop/thank-you\?version=).*?(?=&amp;architecture=amd64&amp;lts=true")'
+EOF
+)
+
 distros["Ubuntu"]=$(cat <<EOF
 url='https://ubuntu.com/download/desktop'
 opts='--compressed'
-regex='(?<=<h2>Ubuntu ).*?(?=LTS</h2>)'
+regex='(?<=href="/download/desktop/thank-you\?version=).*?(?=&amp;architecture=amd64")'
+EOF
+)
+
+distros["UbuntuStudioLTS"]=$(cat <<EOF
+url='https://ubuntustudio.org/download/'
+opts='--compressed'
+regex='(?<=<h2>Ubuntu Studio )\d+\.\d+(?:\.\d+)?(?= LTS</h2>)'
 EOF
 )
 
 distros["UbuntuStudio"]=$(cat <<EOF
 url='https://ubuntustudio.org/download/'
 opts='--compressed'
-regex='(?<=<h2>Ubuntu Studio ).*?(?= LTS</h2>)'
+regex='(?<=<h2>Ubuntu Studio )\d+\.\d+(?:\.\d+)?(?=</h2>)'
 EOF
 )
 

@@ -22,6 +22,8 @@ Q4OS: 5.7
 Qubes: 4.2.3
 RaspberryPiOS: 2024-11-19
 Tails: 6.10
-Ubuntu: 24.04.1
-UbuntuStudio: 24.04.1
+Ubuntu: 24.10
+UbuntuLTS: 24.04.1
+UbuntuStudio: 24.10
+UbuntuStudioLTS: 24.04.1
 Wubuntu: 11.24.04.2
