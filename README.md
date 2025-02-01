@@ -57,6 +57,7 @@
   - [OctoPi](https://octoprint.org/download/)
 - [Recalbox](https://www.recalbox.com/download/stable/rpi/)
 - [RetroPie](https://retropie.org.uk/)
+- [Ubuntu](https://ubuntu.com/download/raspberry-pi)
 - [Volumio](https://volumio.com/en/get-started/)
 
 # Tools
