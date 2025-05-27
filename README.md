@@ -7,6 +7,7 @@
 | Name  | Description | Based on
 |---|---|---|
 | [Arch](https://archlinux.org/download/) | A minimalist, lightweight, and bleeding edge distribution that follows a rolling release model and offers customizability. It is a DIY distro for proficient GNU/Linux users who want to tweak their system according to their needs. | Independent |
+| [blendOS](https://blendos.co/) | With Android app support and Fedora, Debian, CentOS Stream and Ubuntu containers available, as well as system packages/DEs/kernels from Arch Linux and the AUR. | Arch |
 | [CachyOS](https://cachyos.org/) | It focuses on speed and security optimisations - the default Linux kernel is heavily optimised using the BORE (Burst-Oriented Response Enhancer) scheduler, while the desktop packages are compiled with LTO, x86-64-v3 and x86-64-v4, Zen 4 optimization, security flags and performance improvements. | Arch |
 | [EndeavourOS](https://endeavouros.com/) | Aims to be a spiritual successor to Antergos -- providing an easy setup and pre-configured desktop environment. | Arch |
 | [Garuda Linux](https://garudalinux.org/downloads) | A performance-oriented distro with many performance enhancing tweaks. | Arch |
