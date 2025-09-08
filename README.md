@@ -39,6 +39,7 @@
 |---|---|---|
 | [Fedora](https://fedoraproject.org/workstation/download) | The flagship Fedora edition featuring the latest GNOME desktop. | Independent |
 | [AlmaLinux](https://almalinux.org/get-almalinux/) | A 1:1 binary compatible with RHEL and pre-Stream CentOS. Fills the gap left by the discontinuation of the CentOS Linux stable release. | Fedora, Red Hat |
+| [Bazzite](https://bazzite.gg/) | Bazzite makes gaming and everyday use smoother and simpler across desktop PCs, handhelds, tablets, and home theater PCs. | Fedora |
 | [Qubes](https://www.qubes-os.org/downloads/) | Main concept is "security by isolation" by using domains implemented as lightweight Xen virtual machines. | Fedora |
 
 ## Other
