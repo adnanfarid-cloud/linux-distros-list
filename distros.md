@@ -12,7 +12,7 @@
 | [EndeavourOS](https://endeavouros.com/) | Aims to be a spiritual successor to Antergos -- providing an easy setup and pre-configured desktop environment. | Arch |
 | [Garuda Linux](https://garudalinux.org/downloads) | A performance-oriented distro with many performance enhancing tweaks. | Arch |
 | [Manjaro](https://manjaro.org/products/download/x86) | A fast, user-friendly, desktop-oriented operating system. Key features include intuitive installation process, automatic hardware detection, stable rolling-release model, ability to install multiple kernels, special Bash scripts for managing graphics drivers and extensive desktop configurability. | Arch |
-| [Omarchy](https://omarchy.org/) | Beautiful, Modern & Opinionated Linux by DHH | Arch |
+| [Omarchy](https://omarchy.org/) | A beautiful, modern & opinionated Linux by DHH | Arch |
 
 ## Debian-based
 
