@@ -10,7 +10,7 @@
 | [blendOS](https://blendos.co/) | With Android app support and Fedora, Debian, CentOS Stream and Ubuntu containers available, as well as system packages/DEs/kernels from Arch Linux and the AUR. | Arch |
 | [CachyOS](https://cachyos.org/) | It focuses on speed and security optimisations - the default Linux kernel is heavily optimised using the BORE (Burst-Oriented Response Enhancer) scheduler, while the desktop packages are compiled with LTO, x86-64-v3 and x86-64-v4, Zen 4 optimization, security flags and performance improvements. | Arch |
 | [EndeavourOS](https://endeavouros.com/) | Aims to be a spiritual successor to Antergos -- providing an easy setup and pre-configured desktop environment. | Arch |
-| [Garuda Linux](https://garudalinux.org/downloads) | A performance-oriented distro with many performance enhancing tweaks. | Arch |
+| [Garuda Linux](https://garudalinux.org/editions) | A performance-oriented distro with many performance enhancing tweaks. | Arch |
 | [Manjaro](https://manjaro.org/products/download/x86) | A fast, user-friendly, desktop-oriented operating system. Key features include intuitive installation process, automatic hardware detection, stable rolling-release model, ability to install multiple kernels, special Bash scripts for managing graphics drivers and extensive desktop configurability. | Arch |
 | [Omarchy](https://omarchy.org/) | A beautiful, modern & opinionated Linux by DHH | Arch |
 | [Omakub](https://omakub.org/) | An Omakase developer setup for Ubuntu 24.04+ by DHH |  |
