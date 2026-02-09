@@ -56,6 +56,7 @@
 - [Raspberry Pi OS](https://www.raspberrypi.com/software/)
   - [Pi-Apps](https://pi-apps.io/)
   - [PiKISS](https://github.com/jmcerrejon/PiKISS)
+- [DietPi](https://dietpi.com/#download)
 - [FydeOS](https://fydeos.io/download/sbc/)
   - [Enable Streaming Services](https://fydeos.io/help/knowledge-base/getting-started/setup/enable-streaming-services/)
 - [Lakka](https://www.lakka.tv/get/)
