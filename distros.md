@@ -54,6 +54,7 @@
 # [Raspberry Pi](https://www.raspberrypi.com/)
 
 - [Raspberry Pi OS](https://www.raspberrypi.com/software/)
+- [FydeOS](https://fydeos.io/download/sbc/)
 - [Lakka](https://www.lakka.tv/get/)
 - [Max2Play](https://www.max2play.com/en/)
 - [motionEyeOS](https://github.com/motioneye-project/motioneyeos)
