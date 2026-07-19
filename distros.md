@@ -30,6 +30,7 @@
 | [OSGeoLive](https://live.osgeo.org/en/download.html) | Provides pre-configured applications for a range of geospatial use cases, including storage, publishing, viewing, analysis and manipulation of data. It also contains sample datasets and documentation. | Debian, Lubuntu (LTS) |
 | [Q4OS](https://q4os.org/downloads1.html) | offers a classic-style user interface (Trinity) and simple accessories, and to serve stable APIs for complex third-party applications. | Debian (Stable) |
 | [Tails](https://tails.net/install/download/index.en.html) | The Amnesic Incognito Live System (Tails) is a live DVD/USB with the goal of providing complete Internet anonymity for the user. | Debian (Stable) |
+| [TrueNAS](https://www.truenas.com/download/) | TrueNAS is a free, open-source network-attached storage (NAS) operating system that lets you turn almost any PC or server into a powerful file server, backup server, media server, or virtualization host. It is built around the OpenZFS file system, which is known for exceptional data integrity, snapshots, replication, and self-healing capabilities. | Debian (Stable) |
 | [Ubuntu](https://ubuntu.com/download/desktop) | A complete desktop Linux operating system, freely available with both community and professional support. See other [Ubuntu flavors](https://ubuntu.com/desktop/flavors) | Debian |
 | [Ubuntu Studio](https://ubuntustudio.org/download/) | An official variant of Ubuntu for creative individuals in the areas of audio production, video production, graphics design, photography and desktop publishing. | Debian, Ubuntu |
 | [UbuntuDDE](https://ubuntudde.com/download/) | UbuntuDDE is a remix of Ubuntu with the beautiful Deepin Desktop Environment (DDE). | Debian, Ubuntu |
@@ -51,7 +52,6 @@
 |---|---|---|
 | [Alpine Linux](https://www.alpinelinux.org/downloads/) | A security-oriented, lightweight Linux distribution based on musl libc and busybox. | Independent |
 | [openSUSE](https://www.opensuse.org/) | A community program sponsored by SUSE Linux and other companies. Promoting the use of Linux everywhere, this program provides free, easy access to openSUSE, a complete Linux distribution.  | Independent |
-| [TrueNAS](https://www.truenas.com/download/) | - | - |
 
 # [Raspberry Pi](https://www.raspberrypi.com/)
 
