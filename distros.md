@@ -52,6 +52,7 @@
 |---|---|---|
 | [Alpine Linux](https://www.alpinelinux.org/downloads/) | A security-oriented, lightweight Linux distribution based on musl libc and busybox. | Independent |
 | [openSUSE](https://www.opensuse.org/) | A community program sponsored by SUSE Linux and other companies. Promoting the use of Linux everywhere, this program provides free, easy access to openSUSE, a complete Linux distribution.  | Independent |
+| [MINIX 3](https://www.minix3.org/) | A free, open-source, operating system designed to be highly reliable, flexible, and secure. | Independent |
 | [Redox OS](https://www.redox-os.org/) | A complete Unix-like microkernel-based operating system written in Rust, with a focus on security, reliability and safety. | Independent |
 
 # [Raspberry Pi](https://www.raspberrypi.com/)
