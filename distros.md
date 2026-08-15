@@ -78,4 +78,5 @@
 # Tools
 
 - [SystemRescue](https://www.system-rescue.org/Download/)
+- [Rufus](https://rufus.ie/en/#download)
 - [Ventoy](https://www.ventoy.net/en/download.html)
