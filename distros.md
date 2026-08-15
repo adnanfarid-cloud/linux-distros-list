@@ -51,6 +51,7 @@
 | Name  | Description | Based on
 |---|---|---|
 | [Alpine Linux](https://www.alpinelinux.org/downloads/) | A security-oriented, lightweight Linux distribution based on musl libc and busybox. | Independent |
+| [Haiku](https://www.haiku-os.org/) | Inspired by the BeOS, Haiku is fast, simple to use, easy to learn and yet very powerful. | Independent |
 | [openSUSE](https://www.opensuse.org/) | A community program sponsored by SUSE Linux and other companies. Promoting the use of Linux everywhere, this program provides free, easy access to openSUSE, a complete Linux distribution.  | Independent |
 | [MINIX 3](https://www.minix3.org/) | A free, open-source, operating system designed to be highly reliable, flexible, and secure. | Independent |
 | [Redox OS](https://www.redox-os.org/) | A complete Unix-like microkernel-based operating system written in Rust, with a focus on security, reliability and safety. | Independent |
