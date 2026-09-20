@@ -24,6 +24,7 @@
 | [Commodore OS](https://www.commodoreos.net/CommodoreOS.aspx) | This distribution was created for Commodore enthusiasts and people who appreciate a retro-style interface. | Debian, MX Linux |
 | [elementary OS](https://elementary.io/) | Includes a custom desktop environment called Pantheon and many custom apps including Photos, Music, Videos, Calendar, Terminal, Files, and more. | Debian, Ubuntu |
 | [Kali Linux](https://www.kali.org/get-kali/#kali-installer-images) | A collection of security and forensics tools. | Debian (Testing) |
+| [Kicksecure](https://www.kicksecure.com/) | A Security Hardened Linux Distribution | Debian |
 | [Linux Mint](https://linuxmint.com/download.php) | Goal is to provide a classic desktop experience with many convenient, custom tools and optional out-of-the-box multimedia support. | Debian, Ubuntu (LTS) |
 | [MX Linux](https://mxlinux.org/download-links/) | A cooperative venture between the antiX and former MEPIS Linux communities. A mid-weight operating system designed to combine an elegant and efficient desktop with simple configuration, high stability, solid performance and medium-sized footprint. | Debian (Stable), antiX |
 | [Parrot Security](https://parrotsec.org/download/) | A security-oriented distribution featuring a collection of utilities designed for penetration testing, computer forensics, reverse engineering, hacking, privacy, anonymity and cryptography.  | Debian (Testing) |
@@ -43,6 +44,8 @@
 | Name  | Description | Based on
 |---|---|---|
 | [Fedora](https://fedoraproject.org/workstation/download) | The flagship Fedora edition featuring the latest GNOME desktop. | Independent |
+| [Fedora KINOITE](https://fedoraproject.org/atomic-desktops/kinoite/) | The KDE Plasma desktop, in an atomic fashion. | Fedora |
+| [Fedora Silverblue](https://fedoraproject.org/atomic-desktops/silverblue/) | The GNOME desktop experience you know and love in an atomic fashion. | Fedora |
 | [AlmaLinux](https://almalinux.org/get-almalinux/) | A 1:1 binary compatible with RHEL and pre-Stream CentOS. Fills the gap left by the discontinuation of the CentOS Linux stable release. | Fedora, Red Hat |
 | [Bazzite](https://bazzite.gg/) | Bazzite makes gaming and everyday use smoother and simpler across desktop PCs, handhelds, tablets, and home theater PCs. | Fedora |
 | [Qubes](https://www.qubes-os.org/downloads/) | Main concept is "security by isolation" by using domains implemented as lightweight Xen virtual machines. | Fedora |
