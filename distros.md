@@ -29,6 +29,7 @@
 | [MX Linux](https://mxlinux.org/download-links/) | A cooperative venture between the antiX and former MEPIS Linux communities. A mid-weight operating system designed to combine an elegant and efficient desktop with simple configuration, high stability, solid performance and medium-sized footprint. | Debian (Stable), antiX |
 | [Parrot Security](https://parrotsec.org/download/) | A security-oriented distribution featuring a collection of utilities designed for penetration testing, computer forensics, reverse engineering, hacking, privacy, anonymity and cryptography.  | Debian (Testing) |
 | [Pop!_OS](https://pop.system76.com/) | Designed to have a minimal amount of clutter on the desktop without distractions in order to allow the user to focus on work. | Ubuntu, Debian |
+| [PureOS]() | A desktop distribution that can be used as live media (CD or USB) or as full-featured operating systems installed on a hard disk. PureOS uses free and open source software exclusively and is endorsed by the Free Software Foundation. It ships with some privacy features enabled by default such as using DuckDuckGo as the search engine and the HTTPS Everywhere browser extension is enabled. | Debian |
 | [OSGeoLive](https://live.osgeo.org/en/download.html) | Provides pre-configured applications for a range of geospatial use cases, including storage, publishing, viewing, analysis and manipulation of data. It also contains sample datasets and documentation. | Debian, Lubuntu (LTS) |
 | [Q4OS](https://q4os.org/downloads1.html) | offers a classic-style user interface (Trinity) and simple accessories, and to serve stable APIs for complex third-party applications. | Debian (Stable) |
 | [Tails](https://tails.net/install/download/index.en.html) | The Amnesic Incognito Live System (Tails) is a live DVD/USB with the goal of providing complete Internet anonymity for the user. | Debian (Stable) |
@@ -38,6 +39,7 @@
 | [UbuntuDDE](https://ubuntudde.com/download/) | UbuntuDDE is a remix of Ubuntu with the beautiful Deepin Desktop Environment (DDE). | Debian, Ubuntu |
 | [Wubuntu](https://wubuntu.org/download/) | Is based on Ubuntu LTS that has a similar appearance to Windows using the open-source themes. | Debian, Ubuntu |
 | [Ubuntu Touch](https://devices.ubuntu-touch.io/) | Linux mobile OS | Debian, Ubuntu |
+| [Vanilla OS](https://vanillaos.org/) | A fixed-release distribution based on Debian with the GNOME desktop, is an immutable operating system. | Debian |
 
 ## Fedora-based
 
