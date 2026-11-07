@@ -26,6 +26,7 @@
 | [Kali Linux](https://www.kali.org/get-kali/#kali-installer-images) | A collection of security and forensics tools. | Debian (Testing) |
 | [Kicksecure](https://www.kicksecure.com/) | A Security Hardened Linux Distribution | Debian |
 | [Linux Mint](https://linuxmint.com/download.php) | Goal is to provide a classic desktop experience with many convenient, custom tools and optional out-of-the-box multimedia support. | Debian, Ubuntu (LTS) |
+| [LordOS](https://lordos.org/) | LordOS is a free GNU/Linux distribution based on Debian with its own desktop environment, display server and Wayland compositor written in C, its own interface engine, and native apps made to feel calm, clear and private. | Debian |
 | [MX Linux](https://mxlinux.org/download-links/) | A cooperative venture between the antiX and former MEPIS Linux communities. A mid-weight operating system designed to combine an elegant and efficient desktop with simple configuration, high stability, solid performance and medium-sized footprint. | Debian (Stable), antiX |
 | [Parrot Security](https://parrotsec.org/download/) | A security-oriented distribution featuring a collection of utilities designed for penetration testing, computer forensics, reverse engineering, hacking, privacy, anonymity and cryptography.  | Debian (Testing) |
 | [Pop!_OS](https://pop.system76.com/) | Designed to have a minimal amount of clutter on the desktop without distractions in order to allow the user to focus on work. | Ubuntu, Debian |
